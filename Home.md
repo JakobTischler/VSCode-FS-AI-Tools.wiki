@@ -1,6 +1,6 @@
 A Visual Studio Code extension for managing, cleaning and improving FS/Prepar3D AI flightplans, `aircraft.cfg` files as well as `add-ons.cfg` and `scenery.cfg` files. All options are configurable in the extension settings.
 
-![icon@512](https://user-images.githubusercontent.com/748857/213279207-c2d9559b-3afa-45ed-a822-876c1b60ea16.png)
+![icon](https://user-images.githubusercontent.com/748857/213280882-29b8bc51-1c3d-436a-83d1-47094d026915.png)
 
 ---
 
