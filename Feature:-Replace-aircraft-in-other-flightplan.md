@@ -1,0 +1,1 @@
+Replaces aircraft with the same registration in a different flightplan and with the ones from current flightplan file. Ignores aircraft whose registrations don't match. This is basically the same functionality as [Match AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Match-AC%23s), but includes copying the aircraft over to the target flightplan file.
