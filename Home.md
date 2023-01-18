@@ -1,5 +1,7 @@
 A Visual Studio Code extension for managing, cleaning and improving FS/Prepar3D AI flightplans, `aircraft.cfg` files as well as `add-ons.cfg` and `scenery.cfg` files. All options are configurable in the extension settings.
 
+![icon@512](https://user-images.githubusercontent.com/748857/213279207-c2d9559b-3afa-45ed-a822-876c1b60ea16.png)
+
 ---
 
 ## Installation
@@ -26,14 +28,14 @@ A Visual Studio Code extension for managing, cleaning and improving FS/Prepar3D 
 * [Delete Aircraft](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Delete-Aircraft): finds and deletes fltsim entries and texture folders
 * [Generate Airports](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Generate-Airports): generates the flightplan's airports.txt file
 * [Group by Aircraft Type](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Group-by-Aircraft-Type): separates the aircraft by type and sorts by wingspan
-* [Match AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Match-AC#s) 
-* [Rebase AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rebase-AC#s)
-* [Rename Files](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rename-Files)
-* [Renumber add ons.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-add-ons.cfg)
-* [Renumber scenery.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-scenery.cfg)
+* [Match AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Match-AC#s): checks for matching registration in source flightplan and uses its AC#
+* [Rebase AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rebase-AC#s): renumbers the AC#s into number groups
+* [Rename Files](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rename-Files): renames the flighplan files to a pre-defined pattern
+* [Renumber add ons.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-add-ons.cfg): renumbers the [Package.x] entries
+* [Renumber scenery.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-scenery.cfg): renumbers the [Area.xxx] entries
 * [Replace aircraft in other flightplan](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Replace-aircraft-in-other-flightplan)
-* [Show aircraft list](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Show-aircraft-list)
-* [Switch FS9 ⟷ FSX](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Switch-FS9-⟷-FSX)
+* [Show aircraft list](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Show-aircraft-list): displays a list of aircraft types in the flightplan
+* [Switch FS9 ⟷ FSX](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Switch-FS9-⟷-FSX): changes the flighplan's days into the FS9/FSX format
 
 ---
 
