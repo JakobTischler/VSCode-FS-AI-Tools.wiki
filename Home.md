@@ -30,12 +30,12 @@ A Visual Studio Code extension for managing, cleaning and improving FS/Prepar3D 
 * [Group by Aircraft Type](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Group-by-Aircraft-Type): separates the aircraft by type and sorts by wingspan
 * [Match AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Match-AC#s): checks for matching registration in source flightplan and uses its AC#
 * [Rebase AC#s](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rebase-AC#s): renumbers the AC#s into number groups
-* [Rename Files](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rename-Files): renames the flighplan files to a pre-defined pattern
+* [Rename Files](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Rename-Files): renames the flightplan files to a pre-defined pattern
 * [Renumber add ons.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-add-ons.cfg): renumbers the [Package.x] entries
 * [Renumber scenery.cfg](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Renumber-scenery.cfg): renumbers the [Area.xxx] entries
 * [Replace aircraft in other flightplan](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Replace-aircraft-in-other-flightplan)
 * [Show aircraft list](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Show-aircraft-list): displays a list of aircraft types in the flightplan
-* [Switch FS9 ⟷ FSX](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Switch-FS9-⟷-FSX): changes the flighplan's days into the FS9/FSX format
+* [Switch FS9 ⟷ FSX](https://github.com/JakobTischler/VSCode-FS-AI-Tools/wiki/Feature:-Switch-FS9-⟷-FSX): changes the flightplan's days into the FS9/FSX format
 
 ---
 
