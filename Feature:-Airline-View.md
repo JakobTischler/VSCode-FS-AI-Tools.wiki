@@ -4,3 +4,9 @@
 * Custom logo directory path can be set with the `fs-ai-tools.airlineView.logoDirectoryPath` setting.
 * Can use master airports file (`fs-ai-tools.masterAirportsFilePath`) if an airport is not found in flightplan's Airports.txt file.
 * Routemap view, using [Great Circle Mapper](http://www.gcmap.com/). Each aircraft type can be toggled.
+
+---
+
+## Preview
+
+![airline-view](https://user-images.githubusercontent.com/748857/213243120-7bfc5a7d-f441-4420-bdf6-7fe2522beaf6.png)
