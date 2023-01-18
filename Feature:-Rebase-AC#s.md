@@ -7,7 +7,9 @@ Sets up a new AC# sequence for the selected aircraft, based on a large and a sma
   * In contrast, `AC#1, AC#1, AC#2, AC#2` are *two* distinct numbers and will result in (e.g.) `AC#10, AC#10, AC#11, AC#11`.
 * In an Aircraft.txt file, each AC# is considered a new aircraft, as that is how aircraft.txt files work.
 
-#### Example
+---
+
+## Example
 * **Old**:
   ```log
   AC#1,4X-EDA,1%,WEEK,IFR,1/18:15...
