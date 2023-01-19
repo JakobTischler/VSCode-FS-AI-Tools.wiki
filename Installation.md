@@ -2,3 +2,9 @@
 2. In VS Code, use the command "Extensions: Install from VSIX..."
 3. Select the downloaded `.vsix` file and install
 4. Reload window.
+
+---
+
+## Requirements
+
+* [Visual Studio Code](https://code.visualstudio.com/) - v1.73.1 or above
